@@ -1,0 +1,34 @@
+
+# InsForge & AI agent skills
+.insforge
+.agent
+.agents
+.augment
+.claude
+.cline
+.github/copilot*
+.kilocode
+.qoder
+.qwen
+.roo
+.trae
+.windsurf
+
+# Dependencies
+**/node_modules/
+
+# Environment Variables & Secrets (CRITICAL)
+**/.env
+**/.env.local
+**/.env.*.local
+
+# Build & Cache
+**/dist/
+**/build/
+contracts/artifacts/
+contracts/cache/
+
+# Logs & Data
+backend/uploads/
+*.log
+npm-debug.log*
